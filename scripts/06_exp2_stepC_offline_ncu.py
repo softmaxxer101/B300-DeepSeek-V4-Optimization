@@ -44,6 +44,7 @@ def main():
             window_size=128,
             index_topk=512,
             enable_heuristic_topk=True,
+            compress_ratios=[0, 0, 4, 128, 4, 128, 4, 128, 4, 128, 4, 128, 4, 128, 4, 128, 4, 128, 4, 128, 4, 128, 4, 128, 4, 128, 4, 128, 4, 128, 4, 128, 4, 128, 4, 128, 4, 128, 4, 128, 4, 128, 4, 0],
         ),
         cuda_graph_config=None,  # Disabled strictly for ncu kernel replay pass (Pic 3 Step C)
     )
@@ -131,7 +132,7 @@ def run_exp2_stepC_ncu():
     ncu_cmd = [
         "ncu",
         "--target-processes", "all",
-        "--profile-from-start", "off",
+        "--profile-from-start", "off", "--clock-control", "none",
         "--set", "roofline",
         "--replay-mode", "kernel",
         "--kernel-name-base", "demangled",

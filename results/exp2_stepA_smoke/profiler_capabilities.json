@@ -1,0 +1,9 @@
+{
+  "nsys_path": "/usr/local/cuda/bin/nsys",
+  "ncu_path": "/usr/local/bin/ncu",
+  "nsys_basic_ok": true,
+  "nsys_gpu_metrics_ok": true,
+  "ncu_ok": true,
+  "ncu_sample": "ected to process 231 (/usr/bin/python3.12)\nGPU: NVIDIA B300 SXM6 AC | CC: 10.3 | VRAM: 287.4 GB\nGEMM OK: torch.Size([4096, 4096])\n==PROF== Disconnected from process 231\n\"ID\",\"Process ID\",\"Process Name\",\"Host Name\",\"Kernel Name\",\"Context\",\"Stream\",\"Block Size\",\"Grid Size\",\"Device\",\"CC\",\"Section Name\",\"Metric Name\",\"Metric Unit\",\"Metric Value\"\n\"0\",\"231\",\"python3.12\",\"127.0.0.1\",\"nvjet_sm103_tst_128x256_64x6_2x2f_2cta_h_bz_NNT\",\"1\",\"7\",\"(256, 1, 1)\",\"(512, 1, 1)\",\"0\",\"10.3\",\"Command line profiler metrics\",\"dram__throughput.avg.pct_of_peak_sustained_elapsed\",\"%\",\"14.79\"\n\"0\",\"231\",\"python3.12\",\"127.0.0.1\",\"nvjet_sm103_tst_128x256_64x6_2x2f_2cta_h_bz_NNT\",\"1\",\"7\",\"(256, 1, 1)\",\"(512, 1, 1)\",\"0\",\"10.3\",\"Command line profiler metrics\",\"sm__throughput.avg.pct_of_peak_sustained_elapsed\",\"%\",\"78.05\"\n",
+  "ncu_err": ""
+}

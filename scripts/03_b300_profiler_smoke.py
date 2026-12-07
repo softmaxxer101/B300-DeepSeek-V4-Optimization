@@ -31,9 +31,10 @@ def verify_b300_profilers():
         "print(f'GPU: {p.name} | CC: {p.major}.{p.minor} | VRAM: {p.total_memory/1e9:.1f} GB')\n"
         "a = torch.randn(4096, 4096, device='cuda', dtype=torch.bfloat16)\n"
         "b = torch.randn(4096, 4096, device='cuda', dtype=torch.bfloat16)\n"
+        "c = a @ b\n"
         "torch.cuda.synchronize()\n"
         "torch.cuda.cudart().cudaProfilerStart()\n"
-        "c = a @ b\n"
+        "for _ in range(3): c = a @ b\n"
         "torch.cuda.synchronize()\n"
         "torch.cuda.cudart().cudaProfilerStop()\n"
         "print('GEMM OK:', c.shape)\n"
@@ -68,7 +69,7 @@ def verify_b300_profilers():
             capture_output=True, text=True,
         )
         report["nsys_basic_ok"] = (st.returncode == 0 and len(st.stdout.strip().splitlines()) >= 2)
-    assert report["nsys_basic_ok"], f"Basic nsys failed!\n{r1.stdout}\n{r1.stderr}"
+    assert report["nsys_basic_ok"], f"Basic nsys failed!\n{r1.stdout}\n{r1.stderr}\nSTATS:\n{st.stdout}\n{st.stderr}"
 
     # 2. Exact Pic 2 Command 1: nsys --gpu-metrics-device=all
     r2 = subprocess.run(
@@ -88,7 +89,7 @@ def verify_b300_profilers():
         [
             "ncu",
             "--target-processes", "all",
-            "--profile-from-start", "off",
+            "--profile-from-start", "off", "--clock-control", "none",
             "--metrics", "sm__throughput.avg.pct_of_peak_sustained_elapsed,dram__throughput.avg.pct_of_peak_sustained_elapsed",
             "--launch-count", "1",
             "--csv",

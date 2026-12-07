@@ -1,0 +1,152 @@
+2026-12-07 20:01:10 - aiperf.plot.logging - INFO - Plot logging initialized with level: INFO
+2026-12-07 20:01:10 - aiperf.plot.logging - INFO - Log file: /artifacts/dryrun_mocker/plots/aiperf_plot.log
+2026-12-07 20:01:10 - aiperf.plot.plot_controller - INFO - Server metrics downsampling: 5.0s windows, mean aggregation
+2026-12-07 20:01:10 - ModeDetector - INFO - Found 2 unique run directories
+2026-12-07 20:01:10 - ModeDetector - INFO - Detected MULTI_RUN mode: 2 run directories found
+2026-12-07 20:01:10 - aiperf.plot.plot_controller - INFO - Generating multi-run plots (2 runs)
+2026-12-07 20:01:10 - DataLoader - INFO - Loading run from: /artifacts/dryrun_mocker/decode_osl16
+2026-12-07 20:01:10 - DataLoader - INFO - Loaded aggregated data from /artifacts/dryrun_mocker/decode_osl16/profile_export_aiperf.json
+2026-12-07 20:01:10 - DataLoader - INFO - Extracted telemetry data with 0 endpoints
+2026-12-07 20:01:10 - DataLoader - INFO - Loaded 86 server metrics from /artifacts/dryrun_mocker/decode_osl16/server_metrics_export.json (0 timeslice data points)
+2026-12-07 20:01:10 - DataLoader - INFO - Loaded server metrics from JSON (Parquet not available)
+2026-12-07 20:01:10 - DataLoader - INFO - Loading run from: /artifacts/dryrun_mocker/prefill_osl1
+2026-12-07 20:01:10 - DataLoader - INFO - Loaded aggregated data from /artifacts/dryrun_mocker/prefill_osl1/profile_export_aiperf.json
+2026-12-07 20:01:10 - DataLoader - INFO - Extracted telemetry data with 0 endpoints
+2026-12-07 20:01:10 - DataLoader - INFO - Loaded 84 server metrics from /artifacts/dryrun_mocker/prefill_osl1/server_metrics_export.json (0 timeslice data points)
+2026-12-07 20:01:10 - DataLoader - INFO - Loaded server metrics from JSON (Parquet not available)
+2026-12-07 20:01:10 - DataLoader - INFO - Found 70 available metrics: ['active_decode_throughput', 'active_decode_throughput_per_user', 'active_prefill_throughput', 'active_prefill_throughput_per_user', 'active_total_throughput', 'benchmark_duration', 'completed_request_count', 'credit_to_start_latency', 'decode_duration', 'e2e_normalized_interactivity_p75', 'e2e_normalized_interactivity_p90', 'e2e_output_token_throughput', 'effective_concurrency', 'effective_decode_concurrency', 'effective_decode_throughput', 'effective_decode_throughput_per_user', 'effective_latency', 'effective_prefill_concurrency', 'effective_prefill_throughput', 'effective_prefill_throughput_per_user', 'effective_total_throughput', 'full_decode_duration', 'full_response_inter_token_latency', 'full_response_output_token_throughput_per_user', 'http_req_blocked', 'http_req_chunks_received', 'http_req_chunks_sent', 'http_req_connecting', 'http_req_connection_overhead', 'http_req_connection_reused', 'http_req_data_received', 'http_req_data_sent', 'http_req_dns_lookup', 'http_req_duration', 'http_req_receiving', 'http_req_sending', 'http_req_total', 'http_req_waiting', 'input_sequence_length', 'input_token_throughput', 'inter_chunk_latency', 'inter_token_latency', 'osl_mismatch_count', 'osl_mismatch_diff_pct', 'output_sequence_length', 'output_token_count', 'output_token_throughput', 'output_token_throughput_per_user', 'overall_usage_prompt_cache_read_pct', 'prefill_throughput_per_user', 'request_count', 'request_error_rate', 'request_latency', 'request_throughput', 'time_to_first_output_token', 'time_to_first_token', 'time_to_second_token', 'tokens_in_flight', 'total_isl', 'total_osl', 'total_output_tokens', 'total_token_throughput', 'total_usage_completion_tokens', 'total_usage_prompt_cache_read_tokens', 'total_usage_prompt_tokens', 'total_usage_total_tokens', 'usage_completion_tokens', 'usage_prompt_cache_read_tokens', 'usage_prompt_tokens', 'usage_total_tokens']
+2026-12-07 20:01:10 - aiperf.plot.config - INFO - Classification disabled for plot 'pareto_curve_throughput_per_gpu_vs_latency': using groups=['model']
+2026-12-07 20:01:10 - aiperf.plot.config - INFO - Classification disabled for plot 'pareto_curve_throughput_per_gpu_vs_interactivity': using groups=['model']
+2026-12-07 20:01:10 - aiperf.plot.config - INFO - Classification disabled for plot 'ttft_vs_throughput': using groups=['model']
+2026-12-07 20:01:10 - aiperf.plot.config - INFO - Classification disabled for plot 'latency_throughput_uncertainty': using groups=['model']
+2026-12-07 20:01:10 - MultiRunPNGExporter - INFO - DataFrame has 2 unique experiment_groups: ['decode_osl16', 'prefill_osl1']
+2026-12-07 20:01:10 - MultiRunPNGExporter - INFO - DataFrame has 1 unique experiment_types: ['treatment']
+2026-12-07 20:01:10 - MultiRunPNGExporter - WARNING - Skipping plot 'pareto_curve_throughput_per_gpu_vs_latency': required metric column(s) missing from run data: ['output_token_throughput_per_gpu']. Verify the benchmark recorded these metrics (e.g. 'time_to_first_token' only exists for streaming runs).
+2026-12-07 20:01:10 - MultiRunPNGExporter - WARNING - Skipping plot 'pareto_curve_throughput_per_gpu_vs_interactivity': required metric column(s) missing from run data: ['output_token_throughput_per_gpu']. Verify the benchmark recorded these metrics (e.g. 'time_to_first_token' only exists for streaming runs).
+2026-12-07 20:01:10 - aiperf.plot.core.plot_generator - INFO - Preparing groups with group_by='model': found 1 unique values: ['DeepSeek-V4-Flash-NVFP4']
+2026-12-07 20:01:10 - aiperf.plot.core.plot_generator - INFO - Applied semantic coloring: 0 baselines, 1 treatments
+2026-12-07 20:01:10 - aiperf.plot.core.plot_generator - INFO -   Baselines: []
+2026-12-07 20:01:10 - aiperf.plot.core.plot_generator - INFO -   Treatments: ['DeepSeek-V4-Flash-NVFP4']
+2026-12-07 20:01:10 - aiperf.plot.core.plot_generator - INFO -   Color assignments: {'DeepSeek-V4-Flash-NVFP4': '#76B900'}
+2026-12-07 20:01:10 - choreographer.browsers.chromium - INFO - Chromium init'ed with kwargs {}
+2026-12-07 20:01:10 - MultiRunPNGExporter - ERROR - Failed to generate ttft_vs_throughput: 
+
+Kaleido requires Google Chrome to be installed.
+
+Either download and install Chrome yourself following Google's instructions for your operating system,
+or install it from your terminal by running:
+
+    $ plotly_get_chrome
+
+
+2026-12-07 20:01:10 - MultiRunPNGExporter - WARNING - Skipping plot 'latency_throughput_uncertainty': required metric column(s) missing from run data: ['output_token_throughput_per_gpu']. Verify the benchmark recorded these metrics (e.g. 'time_to_first_token' only exists for streaming runs).
+2026-12-07 20:07:09 - aiperf.plot.logging - INFO - Plot logging initialized with level: INFO
+2026-12-07 20:07:10 - aiperf.plot.logging - INFO - Log file: /artifacts/dryrun_mocker/plots/aiperf_plot.log
+2026-12-07 20:07:10 - aiperf.plot.plot_controller - INFO - Server metrics downsampling: 5.0s windows, mean aggregation
+2026-12-07 20:07:10 - ModeDetector - INFO - Found 2 unique run directories
+2026-12-07 20:07:10 - ModeDetector - INFO - Detected MULTI_RUN mode: 2 run directories found
+2026-12-07 20:07:10 - aiperf.plot.plot_controller - INFO - Generating multi-run plots (2 runs)
+2026-12-07 20:07:10 - DataLoader - INFO - Loading run from: /artifacts/dryrun_mocker/decode_osl16
+2026-12-07 20:07:10 - DataLoader - INFO - Loaded aggregated data from /artifacts/dryrun_mocker/decode_osl16/profile_export_aiperf.json
+2026-12-07 20:07:10 - DataLoader - INFO - Extracted telemetry data with 0 endpoints
+2026-12-07 20:07:10 - DataLoader - INFO - Loaded 86 server metrics from /artifacts/dryrun_mocker/decode_osl16/server_metrics_export.json (0 timeslice data points)
+2026-12-07 20:07:10 - DataLoader - INFO - Loaded server metrics from JSON (Parquet not available)
+2026-12-07 20:07:10 - DataLoader - INFO - Loading run from: /artifacts/dryrun_mocker/prefill_osl1
+2026-12-07 20:07:10 - DataLoader - INFO - Loaded aggregated data from /artifacts/dryrun_mocker/prefill_osl1/profile_export_aiperf.json
+2026-12-07 20:07:10 - DataLoader - INFO - Extracted telemetry data with 0 endpoints
+2026-12-07 20:07:10 - DataLoader - INFO - Loaded 84 server metrics from /artifacts/dryrun_mocker/prefill_osl1/server_metrics_export.json (0 timeslice data points)
+2026-12-07 20:07:10 - DataLoader - INFO - Loaded server metrics from JSON (Parquet not available)
+2026-12-07 20:07:10 - DataLoader - INFO - Found 70 available metrics: ['active_decode_throughput', 'active_decode_throughput_per_user', 'active_prefill_throughput', 'active_prefill_throughput_per_user', 'active_total_throughput', 'benchmark_duration', 'completed_request_count', 'credit_to_start_latency', 'decode_duration', 'e2e_normalized_interactivity_p75', 'e2e_normalized_interactivity_p90', 'e2e_output_token_throughput', 'effective_concurrency', 'effective_decode_concurrency', 'effective_decode_throughput', 'effective_decode_throughput_per_user', 'effective_latency', 'effective_prefill_concurrency', 'effective_prefill_throughput', 'effective_prefill_throughput_per_user', 'effective_total_throughput', 'full_decode_duration', 'full_response_inter_token_latency', 'full_response_output_token_throughput_per_user', 'http_req_blocked', 'http_req_chunks_received', 'http_req_chunks_sent', 'http_req_connecting', 'http_req_connection_overhead', 'http_req_connection_reused', 'http_req_data_received', 'http_req_data_sent', 'http_req_dns_lookup', 'http_req_duration', 'http_req_receiving', 'http_req_sending', 'http_req_total', 'http_req_waiting', 'input_sequence_length', 'input_token_throughput', 'inter_chunk_latency', 'inter_token_latency', 'osl_mismatch_count', 'osl_mismatch_diff_pct', 'output_sequence_length', 'output_token_count', 'output_token_throughput', 'output_token_throughput_per_user', 'overall_usage_prompt_cache_read_pct', 'prefill_throughput_per_user', 'request_count', 'request_error_rate', 'request_latency', 'request_throughput', 'time_to_first_output_token', 'time_to_first_token', 'time_to_second_token', 'tokens_in_flight', 'total_isl', 'total_osl', 'total_output_tokens', 'total_token_throughput', 'total_usage_completion_tokens', 'total_usage_prompt_cache_read_tokens', 'total_usage_prompt_tokens', 'total_usage_total_tokens', 'usage_completion_tokens', 'usage_prompt_cache_read_tokens', 'usage_prompt_tokens', 'usage_total_tokens']
+2026-12-07 20:07:10 - aiperf.plot.config - INFO - Classification disabled for plot 'pareto_curve_throughput_per_gpu_vs_latency': using groups=['model']
+2026-12-07 20:07:10 - aiperf.plot.config - INFO - Classification disabled for plot 'pareto_curve_throughput_per_gpu_vs_interactivity': using groups=['model']
+2026-12-07 20:07:10 - aiperf.plot.config - INFO - Classification disabled for plot 'ttft_vs_throughput': using groups=['model']
+2026-12-07 20:07:10 - aiperf.plot.config - INFO - Classification disabled for plot 'latency_throughput_uncertainty': using groups=['model']
+2026-12-07 20:07:10 - MultiRunPNGExporter - INFO - DataFrame has 2 unique experiment_groups: ['decode_osl16', 'prefill_osl1']
+2026-12-07 20:07:10 - MultiRunPNGExporter - INFO - DataFrame has 1 unique experiment_types: ['treatment']
+2026-12-07 20:07:10 - MultiRunPNGExporter - WARNING - Skipping plot 'pareto_curve_throughput_per_gpu_vs_latency': required metric column(s) missing from run data: ['output_token_throughput_per_gpu']. Verify the benchmark recorded these metrics (e.g. 'time_to_first_token' only exists for streaming runs).
+2026-12-07 20:07:10 - MultiRunPNGExporter - WARNING - Skipping plot 'pareto_curve_throughput_per_gpu_vs_interactivity': required metric column(s) missing from run data: ['output_token_throughput_per_gpu']. Verify the benchmark recorded these metrics (e.g. 'time_to_first_token' only exists for streaming runs).
+2026-12-07 20:07:10 - aiperf.plot.core.plot_generator - INFO - Preparing groups with group_by='model': found 1 unique values: ['DeepSeek-V4-Flash-NVFP4']
+2026-12-07 20:07:10 - aiperf.plot.core.plot_generator - INFO - Applied semantic coloring: 0 baselines, 1 treatments
+2026-12-07 20:07:10 - aiperf.plot.core.plot_generator - INFO -   Baselines: []
+2026-12-07 20:07:10 - aiperf.plot.core.plot_generator - INFO -   Treatments: ['DeepSeek-V4-Flash-NVFP4']
+2026-12-07 20:07:10 - aiperf.plot.core.plot_generator - INFO -   Color assignments: {'DeepSeek-V4-Flash-NVFP4': '#76B900'}
+2026-12-07 20:07:11 - choreographer.browsers.chromium - INFO - Chromium init'ed with kwargs {}
+2026-12-07 20:07:11 - choreographer.browsers.chromium - INFO - Found chromium path: /home/dynamo/.local/share/choreographer/deps/chrome-linux64/chrome
+2026-12-07 20:07:11 - choreographer.utils._tmpfile - INFO - Temp directory created: /tmp/tmpytpvhkkm.
+2026-12-07 20:07:11 - choreographer.browser_async - INFO - Opening browser.
+2026-12-07 20:07:11 - choreographer.utils._tmpfile - INFO - Temp directory created: /tmp/tmpv7ebno89.
+2026-12-07 20:07:11 - choreographer.browsers.chromium - INFO - Temporary directory at: /tmp/tmpv7ebno89
+2026-12-07 20:07:11 - choreographer.browser_async - INFO - Closing browser.
+2026-12-07 20:07:11 - choreographer.utils._tmpfile - INFO - TemporaryDirectory.cleanup() worked.
+2026-12-07 20:07:11 - choreographer.utils._tmpfile - INFO - shutil.rmtree worked.
+2026-12-07 20:07:11 - choreographer.utils._tmpfile - INFO - TemporaryDirectory.cleanup() worked.
+2026-12-07 20:07:11 - choreographer.utils._tmpfile - INFO - shutil.rmtree worked.
+2026-12-07 20:07:11 - kaleido.kaleido - INFO - Cancelling tasks.
+2026-12-07 20:07:11 - kaleido.kaleido - INFO - Exiting Kaleido/Choreo
+2026-12-07 20:07:11 - MultiRunPNGExporter - ERROR - Failed to generate ttft_vs_throughput: ('The browser seemed to close immediately after starting.', 'You can set the `logging.Logger` level lower to see more output.', 'You may try installing a known working copy of Chrome by running ', '`$ choreo_get_chrome`.It may be your browser auto-updated and will now work upon restart. The browser we tried to start is located at /home/dynamo/.local/share/choreographer/deps/chrome-linux64/chrome.')
+2026-12-07 20:07:11 - MultiRunPNGExporter - WARNING - Skipping plot 'latency_throughput_uncertainty': required metric column(s) missing from run data: ['output_token_throughput_per_gpu']. Verify the benchmark recorded these metrics (e.g. 'time_to_first_token' only exists for streaming runs).
+2026-12-07 20:07:11 - choreographer.utils._tmpfile - INFO - TemporaryDirectory.cleanup() worked.
+2026-12-07 20:07:11 - choreographer.utils._tmpfile - INFO - shutil.rmtree worked.
+2026-12-07 20:12:26 - aiperf.plot.logging - INFO - Plot logging initialized with level: INFO
+2026-12-07 20:12:27 - aiperf.plot.logging - INFO - Log file: /artifacts/dryrun_mocker/plots/aiperf_plot.log
+2026-12-07 20:12:27 - aiperf.plot.plot_controller - INFO - Server metrics downsampling: 5.0s windows, mean aggregation
+2026-12-07 20:12:27 - ModeDetector - INFO - Found 2 unique run directories
+2026-12-07 20:12:27 - ModeDetector - INFO - Detected MULTI_RUN mode: 2 run directories found
+2026-12-07 20:12:27 - aiperf.plot.plot_controller - INFO - Generating multi-run plots (2 runs)
+2026-12-07 20:12:27 - DataLoader - INFO - Loading run from: /artifacts/dryrun_mocker/decode_osl16
+2026-12-07 20:12:27 - DataLoader - INFO - Loaded aggregated data from /artifacts/dryrun_mocker/decode_osl16/profile_export_aiperf.json
+2026-12-07 20:12:27 - DataLoader - INFO - Extracted telemetry data with 0 endpoints
+2026-12-07 20:12:27 - DataLoader - INFO - Loaded 86 server metrics from /artifacts/dryrun_mocker/decode_osl16/server_metrics_export.json (0 timeslice data points)
+2026-12-07 20:12:27 - DataLoader - INFO - Loaded server metrics from JSON (Parquet not available)
+2026-12-07 20:12:27 - DataLoader - INFO - Loading run from: /artifacts/dryrun_mocker/prefill_osl1
+2026-12-07 20:12:27 - DataLoader - INFO - Loaded aggregated data from /artifacts/dryrun_mocker/prefill_osl1/profile_export_aiperf.json
+2026-12-07 20:12:27 - DataLoader - INFO - Extracted telemetry data with 0 endpoints
+2026-12-07 20:12:27 - DataLoader - INFO - Loaded 84 server metrics from /artifacts/dryrun_mocker/prefill_osl1/server_metrics_export.json (0 timeslice data points)
+2026-12-07 20:12:27 - DataLoader - INFO - Loaded server metrics from JSON (Parquet not available)
+2026-12-07 20:12:27 - DataLoader - INFO - Found 70 available metrics: ['active_decode_throughput', 'active_decode_throughput_per_user', 'active_prefill_throughput', 'active_prefill_throughput_per_user', 'active_total_throughput', 'benchmark_duration', 'completed_request_count', 'credit_to_start_latency', 'decode_duration', 'e2e_normalized_interactivity_p75', 'e2e_normalized_interactivity_p90', 'e2e_output_token_throughput', 'effective_concurrency', 'effective_decode_concurrency', 'effective_decode_throughput', 'effective_decode_throughput_per_user', 'effective_latency', 'effective_prefill_concurrency', 'effective_prefill_throughput', 'effective_prefill_throughput_per_user', 'effective_total_throughput', 'full_decode_duration', 'full_response_inter_token_latency', 'full_response_output_token_throughput_per_user', 'http_req_blocked', 'http_req_chunks_received', 'http_req_chunks_sent', 'http_req_connecting', 'http_req_connection_overhead', 'http_req_connection_reused', 'http_req_data_received', 'http_req_data_sent', 'http_req_dns_lookup', 'http_req_duration', 'http_req_receiving', 'http_req_sending', 'http_req_total', 'http_req_waiting', 'input_sequence_length', 'input_token_throughput', 'inter_chunk_latency', 'inter_token_latency', 'osl_mismatch_count', 'osl_mismatch_diff_pct', 'output_sequence_length', 'output_token_count', 'output_token_throughput', 'output_token_throughput_per_user', 'overall_usage_prompt_cache_read_pct', 'prefill_throughput_per_user', 'request_count', 'request_error_rate', 'request_latency', 'request_throughput', 'time_to_first_output_token', 'time_to_first_token', 'time_to_second_token', 'tokens_in_flight', 'total_isl', 'total_osl', 'total_output_tokens', 'total_token_throughput', 'total_usage_completion_tokens', 'total_usage_prompt_cache_read_tokens', 'total_usage_prompt_tokens', 'total_usage_total_tokens', 'usage_completion_tokens', 'usage_prompt_cache_read_tokens', 'usage_prompt_tokens', 'usage_total_tokens']
+2026-12-07 20:12:27 - aiperf.plot.config - INFO - Classification disabled for plot 'pareto_curve_throughput_per_gpu_vs_latency': using groups=['model']
+2026-12-07 20:12:27 - aiperf.plot.config - INFO - Classification disabled for plot 'pareto_curve_throughput_per_gpu_vs_interactivity': using groups=['model']
+2026-12-07 20:12:27 - aiperf.plot.config - INFO - Classification disabled for plot 'ttft_vs_throughput': using groups=['model']
+2026-12-07 20:12:27 - aiperf.plot.config - INFO - Classification disabled for plot 'latency_throughput_uncertainty': using groups=['model']
+2026-12-07 20:12:27 - MultiRunPNGExporter - INFO - DataFrame has 2 unique experiment_groups: ['decode_osl16', 'prefill_osl1']
+2026-12-07 20:12:27 - MultiRunPNGExporter - INFO - DataFrame has 1 unique experiment_types: ['treatment']
+2026-12-07 20:12:27 - MultiRunPNGExporter - WARNING - Skipping plot 'pareto_curve_throughput_per_gpu_vs_latency': required metric column(s) missing from run data: ['output_token_throughput_per_gpu']. Verify the benchmark recorded these metrics (e.g. 'time_to_first_token' only exists for streaming runs).
+2026-12-07 20:12:27 - MultiRunPNGExporter - WARNING - Skipping plot 'pareto_curve_throughput_per_gpu_vs_interactivity': required metric column(s) missing from run data: ['output_token_throughput_per_gpu']. Verify the benchmark recorded these metrics (e.g. 'time_to_first_token' only exists for streaming runs).
+2026-12-07 20:12:27 - aiperf.plot.core.plot_generator - INFO - Preparing groups with group_by='model': found 1 unique values: ['DeepSeek-V4-Flash-NVFP4']
+2026-12-07 20:12:27 - aiperf.plot.core.plot_generator - INFO - Applied semantic coloring: 0 baselines, 1 treatments
+2026-12-07 20:12:27 - aiperf.plot.core.plot_generator - INFO -   Baselines: []
+2026-12-07 20:12:27 - aiperf.plot.core.plot_generator - INFO -   Treatments: ['DeepSeek-V4-Flash-NVFP4']
+2026-12-07 20:12:27 - aiperf.plot.core.plot_generator - INFO -   Color assignments: {'DeepSeek-V4-Flash-NVFP4': '#76B900'}
+2026-12-07 20:12:27 - choreographer.browsers.chromium - INFO - Chromium init'ed with kwargs {}
+2026-12-07 20:12:27 - choreographer.browsers.chromium - INFO - Found chromium path: /home/dynamo/.local/share/choreographer/deps/chrome-linux64/chrome
+2026-12-07 20:12:27 - choreographer.utils._tmpfile - INFO - Temp directory created: /tmp/tmpyvrzmv4c.
+2026-12-07 20:12:27 - choreographer.browser_async - INFO - Opening browser.
+2026-12-07 20:12:27 - choreographer.utils._tmpfile - INFO - Temp directory created: /tmp/tmp8fb0r4ci.
+2026-12-07 20:12:27 - choreographer.browsers.chromium - INFO - Temporary directory at: /tmp/tmp8fb0r4ci
+2026-12-07 20:12:28 - kaleido.kaleido - INFO - Conforming 1 to file:///tmp/tmpyvrzmv4c/index.html
+2026-12-07 20:12:28 - kaleido.kaleido - INFO - Waiting on all navigates
+2026-12-07 20:12:29 - kaleido.kaleido - INFO - All navigates done, putting them all in queue.
+2026-12-07 20:12:29 - kaleido.kaleido - INFO - Getting tab from queue (has 1)
+2026-12-07 20:12:29 - kaleido.kaleido - INFO - Got 8212
+2026-12-07 20:12:29 - kaleido._kaleido_tab - INFO - Processing TTFT_vs_Throughput.png
+2026-12-07 20:12:29 - kaleido._kaleido_tab - INFO - Sending big command for TTFT_vs_Throughput.png.
+2026-12-07 20:12:29 - kaleido._kaleido_tab - INFO - Sent big command for TTFT_vs_Throughput.png.
+2026-12-07 20:12:29 - kaleido.kaleido - INFO - Reloading tab 8212 before return.
+2026-12-07 20:12:30 - kaleido.kaleido - INFO - Putting tab 8212 back (queue size: 0).
+2026-12-07 20:12:30 - kaleido.kaleido - INFO - Waiting for all cleanups to finish.
+2026-12-07 20:12:30 - kaleido.kaleido - INFO - Exiting Kaleido
+2026-12-07 20:12:30 - choreographer.browser_async - INFO - Closing browser.
+2026-12-07 20:12:30 - choreographer.browser_async - INFO - Closing browser.
+2026-12-07 20:12:30 - choreographer.utils._tmpfile - INFO - TemporaryDirectory.cleanup() worked.
+2026-12-07 20:12:30 - choreographer.utils._tmpfile - INFO - shutil.rmtree worked.
+2026-12-07 20:12:30 - kaleido.kaleido - INFO - Cancelling tasks.
+2026-12-07 20:12:30 - kaleido.kaleido - INFO - Exiting Kaleido/Choreo
+2026-12-07 20:12:30 - choreographer.utils._tmpfile - INFO - TemporaryDirectory.cleanup() worked.
+2026-12-07 20:12:30 - choreographer.utils._tmpfile - INFO - shutil.rmtree worked.
+2026-12-07 20:12:30 - choreographer.utils._tmpfile - INFO - TemporaryDirectory.cleanup() worked.
+2026-12-07 20:12:30 - choreographer.utils._tmpfile - INFO - shutil.rmtree worked.
+2026-12-07 20:12:30 - kaleido.kaleido - INFO - Cancelling tasks.
+2026-12-07 20:12:30 - kaleido.kaleido - INFO - Exiting Kaleido/Choreo
+2026-12-07 20:12:30 - MultiRunPNGExporter - WARNING - Skipping plot 'latency_throughput_uncertainty': required metric column(s) missing from run data: ['output_token_throughput_per_gpu']. Verify the benchmark recorded these metrics (e.g. 'time_to_first_token' only exists for streaming runs).
+2026-12-07 20:12:30 - choreographer.utils._tmpfile - INFO - TemporaryDirectory.cleanup() worked.
+2026-12-07 20:12:30 - choreographer.utils._tmpfile - INFO - shutil.rmtree worked.
