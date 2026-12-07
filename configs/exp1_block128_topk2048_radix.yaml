@@ -1,0 +1,15 @@
+max_batch_size: 32
+max_num_tokens: 33280
+max_seq_len: 33280
+kv_cache_config:
+  tokens_per_block: 128
+  free_gpu_memory_fraction: 0.85
+  enable_block_reuse: false
+sparse_attention_config:
+  algorithm: deepseek_v4
+  window_size: 128
+  index_topk: 2048
+  enable_heuristic_topk: false
+cuda_graph_config:
+  enable_padding: true
+  max_batch_size: 32
