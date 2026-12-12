@@ -1,16 +1,5 @@
 # B300 DeepSeek-V4 Inference Optimization
 
-\<p align="center">
-&#x20; \<strong>Optimizing DeepSeek-V4-Flash-NVFP4 inference on NVIDIA Blackwell B300\</strong>
-\</p>
-
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/GPU-NVIDIA%20B300-76B900?logo=nvidia&logoColor=white](https://img.shields.io/badge/GPU-NVIDIA%20B300-76B900?logo=nvidia\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Model-DeepSeek--V4--Flash--NVFP4-blue](https://img.shields.io/badge/Model-DeepSeek--V4--Flash--NVFP4-blue)" />
-&#x20; \<img src="[https://img.shields.io/badge/Runtime-TensorRT--LLM-76B900](https://img.shields.io/badge/Runtime-TensorRT--LLM-76B900)" />
-&#x20; \<img src="[https://img.shields.io/badge/Focus-Inference%20Optimization-orange](https://img.shields.io/badge/Focus-Inference%20Optimization-orange)" />
-\</p>
-
 An experimental investigation into inference performance, attention optimization, KV-cache configurations, and GPU kernel behavior while serving **DeepSeek-V4-Flash-NVFP4** on a single NVIDIA Blackwell B300 GPU.
 
 This project explores how runtime configurations, workload characteristics, and low-level GPU execution influence inference throughput, latency, and hardware utilization.
